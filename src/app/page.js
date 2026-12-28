@@ -21,10 +21,10 @@ export default function Page() {
         <p className="text-xl">Game Developer</p>
 
         <Link
-          className="border-2 w-40 mx-auto border-black p-2"
+          className="border-2 w-50 mx-auto border-black p-2"
           href="/projects"
         >
-          See my work
+          Check out my projects
         </Link>
       </div>
     </div>

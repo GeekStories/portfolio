@@ -1,14 +1,15 @@
 export default function PrivacyPolicy() {
   return (
     <main style={{ padding: "2rem", maxWidth: "700px", margin: "auto" }}>
-      <h1>Privacy Policy</h1>
+      <b>Privacy Policy</b>
       <p>
         This app does not intentionally collect any personal user data. However,
         it uses Unity as a development platform and is published on Google Play,
         which may collect certain information as part of their standard
         operations.
       </p>
-      <h2>Third-Party Services</h2>
+      <br />
+      <b>Third-Party Services:</b>
       <ul>
         <li>
           <strong>Unity:</strong> Unity may collect device information and usage
@@ -19,7 +20,8 @@ export default function PrivacyPolicy() {
           described in their privacy policy.
         </li>
       </ul>
-      <h2>Contact</h2>
+      <br />
+      <b>Contact</b>
       <p>
         If you have any questions about this privacy policy, please{" "}
         <a
