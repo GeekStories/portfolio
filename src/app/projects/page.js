@@ -13,8 +13,11 @@ function WebsiteCard({ title, link, description }) {
 
 export default function Page() {
   return (
-    <div className="w-11/12 flex flex-col mx-auto gap-5 mt-16">
-      <div className="projectsBoxWrapper">
+    <div>
+      <h1 className="w-1/2 mx-auto text-left border-b-2 font-light text-4xl pb-2 pl-4">
+        My Games
+      </h1>
+      <div className="w-11/12 flex justify-center mx-auto gap-5 mt-16">
         <a
           href="https://geekstories.itch.io/playlemons"
           target="_blank"
@@ -29,7 +32,18 @@ export default function Page() {
         <a
           href="https://geekstories.itch.io/espresso-self"
           target="_blank"
-          className="w-145.25"
+          className="w-90"
+        >
+          <img
+            src="images/tidecharter_logo.png"
+            alt="Espresso Self Logo"
+            className="overflow-hidden rounded-lg border-2"
+          />
+        </a>
+        <a
+          href="https://geekstories.itch.io/espresso-self"
+          target="_blank"
+          className="w-127"
         >
           <img
             src="images/expresso_self_logo.png"

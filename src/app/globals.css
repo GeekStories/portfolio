@@ -19,16 +19,8 @@ body {
   @apply underline text-blue-400;
 }
 
-.projectLink {
-  @apply flex items-center justify-center gap-2 bg-blue-500 rounded text-sm text-white px-4 py-2 hover:cursor-pointer;
-}
-
 .sectionTitle {
   @apply text-3xl font-medium font-serif;
-}
-
-.projectsBoxWrapper {
-  @apply flex flex-col items-center gap-1 w-full;
 }
 
 .socialLink {
